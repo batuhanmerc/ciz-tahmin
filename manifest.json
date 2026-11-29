@@ -1,0 +1,17 @@
+{
+  "name": "Çiz ve Tahmin Et",
+  "short_name": "Çiz Tahmin",
+  "description": "İki kişilik canlı çizim ve tahmin oyunu",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4c3bcf",
+  "theme_color": "#4c3bcf",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
